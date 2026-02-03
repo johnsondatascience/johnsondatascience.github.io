@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael Johnson | Senior Data Scientist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-name">Michael Johnson</span>
+                <span class="logo-title">Data Scientist</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="resume.html" class="nav-link">Resume</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-photo">
+                    <div class="photo-placeholder">MJ</div>
+                </div>
+                <div class="hero-text">
+                    <h1 class="hero-title">Michael Johnson</h1>
+                    <p class="hero-subtitle">Senior Data Scientist | Marketing Measurement & Production ML at Scale</p>
+                    <p class="hero-description">
+                        10 years building reliable ML systems that drive revenue and mitigate risk for platforms serving 100M+ users. 
+                        Expertise in Bayesian inference, causal attribution, and data infrastructure at scale.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="resume.html" class="btn btn-primary">Download Resume</a>
+                        <a href="portfolio.html" class="btn btn-secondary">View Portfolio</a>
+                    </div>
+                    <p class="hero-location">📍 Orange County, CA | Open to Remote, Hybrid, or Local Roles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Selected Projects</h2>
+            <div class="section-divider"></div>
+            
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <svg viewBox="0 0 100 60" class="chart-icon">
+                                <polyline points="10,50 30,30 50,40 70,15 90,25" fill="none" stroke="currentColor" stroke-width="3"/>
+                                <circle cx="30" cy="30" r="4" fill="currentColor"/>
+                                <circle cx="50" cy="40" r="4" fill="currentColor"/>
+                                <circle cx="70" cy="15" r="4" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Revenue Forecasting at 100M+ Users</h3>
+                        <p class="project-company">Pluto TV (Paramount)</p>
+                        <p class="project-description">
+                            Owned revenue and engagement forecasts across 30+ device types using Prophet and PySpark. 
+                            Reduced MAPE by 5%, serving as the primary input for executive financial planning.
+                        </p>
+                        <p class="project-metric">↑ 5% MAPE Reduction</p>
+                        <div class="project-tech">
+                            <code>Python</code>
+                            <code>PySpark</code>
+                            <code>Prophet</code>
+                            <code>MLFlow</code>
+                            <code>Databricks</code>
+                        </div>
+                        <a href="portfolio.html#revenue-forecasting" class="project-link">Learn More →</a>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <svg viewBox="0 0 100 60" class="chart-icon">
+                                <rect x="15" y="35" width="15" height="20" fill="currentColor" opacity="0.6"/>
+                                <rect x="42" y="20" width="15" height="35" fill="currentColor" opacity="0.8"/>
+                                <rect x="69" y="10" width="15" height="45" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Bayesian A/B Testing Framework</h3>
+                        <p class="project-company">Pluto TV (Paramount)</p>
+                        <p class="project-description">
+                            Established statistical framework using PyMC for causal impact measurement with full uncertainty 
+                            quantification. Shortened product development cycles by 20%.
+                        </p>
+                        <p class="project-metric">↑ 20% Faster SDLC</p>
+                        <div class="project-tech">
+                            <code>PyMC</code>
+                            <code>Bayesian Inference</code>
+                            <code>Python</code>
+                            <code>CI/CD</code>
+                        </div>
+                        <a href="portfolio.html#ab-testing" class="project-link">Learn More →</a>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <svg viewBox="0 0 100 60" class="chart-icon">
+                                <rect x="10" y="10" width="25" height="15" rx="2" fill="currentColor" opacity="0.7"/>
+                                <rect x="65" y="10" width="25" height="15" rx="2" fill="currentColor" opacity="0.7"/>
+                                <rect x="37" y="35" width="25" height="15" rx="2" fill="currentColor"/>
+                                <line x1="35" y1="17" x2="40" y2="35" stroke="currentColor" stroke-width="2"/>
+                                <line x1="65" y1="17" x2="60" y2="35" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Data Lakehouse Architecture</h3>
+                        <p class="project-company">Fancy (Fintech)</p>
+                        <p class="project-description">
+                            Architected and deployed scalable data infrastructure using AWS DMS, S3, Glue, and Athena. 
+                            Eliminated reporting-induced production downtime risks.
+                        </p>
+                        <p class="project-metric">✓ 100% System Availability</p>
+                        <div class="project-tech">
+                            <code>AWS</code>
+                            <code>Terraform</code>
+                            <code>S3</code>
+                            <code>Glue</code>
+                            <code>Athena</code>
+                        </div>
+                        <a href="portfolio.html#lakehouse" class="project-link">Learn More →</a>
+                    </div>
+                </div>
+
+                <!-- Project Card 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <svg viewBox="0 0 100 60" class="chart-icon">
+                                <circle cx="30" cy="30" r="8" fill="currentColor" opacity="0.6"/>
+                                <circle cx="70" cy="30" r="8" fill="currentColor" opacity="0.6"/>
+                                <circle cx="50" cy="15" r="5" fill="currentColor" opacity="0.4"/>
+                                <circle cx="50" cy="45" r="5" fill="currentColor" opacity="0.4"/>
+                                <line x1="38" y1="30" x2="62" y2="30" stroke="currentColor" stroke-width="2" stroke-dasharray="4"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">LLM-Based Entity Resolution</h3>
+                        <p class="project-company">Independent Project</p>
+                        <p class="project-description">
+                            Built duplicate detection system using vector embeddings (Sentence-Transformers, PyTorch), 
+                            achieving 98% accuracy. Developed RAG application reducing manual review by 30 hours/month.
+                        </p>
+                        <p class="project-metric">↑ 98% Accuracy</p>
+                        <div class="project-tech">
+                            <code>PyTorch</code>
+                            <code>Sentence-Transformers</code>
+                            <code>RAG</code>
+                            <code>Vector Embeddings</code>
+                        </div>
+                        <a href="portfolio.html#llm-entity" class="project-link">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Expertise Section -->
+    <section class="expertise-section">
+        <div class="container">
+            <h2 class="section-title">What I Bring to Your Team</h2>
+            <div class="section-divider"></div>
+            
+            <div class="expertise-grid">
+                <div class="expertise-card">
+                    <div class="expertise-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 20V10M18 20V4M6 20v-4"/>
+                        </svg>
+                    </div>
+                    <h3>Marketing Measurement & Attribution</h3>
+                    <ul>
+                        <li>Media Mix Modeling (MMM) validation and calibration</li>
+                        <li>Multi-touch attribution (MTA)</li>
+                        <li>Incrementality testing and lift measurement</li>
+                        <li>Bayesian causal inference with uncertainty quantification</li>
+                        <li>Marketing ROI optimization at $10M+ monthly budgets</li>
+                    </ul>
+                </div>
+
+                <div class="expertise-card">
+                    <div class="expertise-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 1v6m0 6v10M1 12h6m6 0h10"/>
+                            <circle cx="12" cy="12" r="10"/>
+                        </svg>
+                    </div>
+                    <h3>Production ML at Scale</h3>
+                    <ul>
+                        <li>Churn prediction for 100M+ users (Ray on Databricks)</li>
+                        <li>Time series forecasting (Prophet, ARIMA, SARIMA)</li>
+                        <li>Real-time inference pipelines</li>
+                        <li>Model lifecycle management (MLFlow)</li>
+                        <li>Feature engineering for massive datasets (50TB+ monthly)</li>
+                    </ul>
+                </div>
+
+                <div class="expertise-card">
+                    <div class="expertise-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2"/>
+                            <path d="M8 21h8M12 17v4"/>
+                        </svg>
+                    </div>
+                    <h3>Data Infrastructure & Leadership</h3>
+                    <ul>
+                        <li>Data Lakehouse architecture (AWS, Terraform)</li>
+                        <li>Infrastructure as Code (IaC) for automated deployments</li>
+                        <li>Platform governance and compliance</li>
+                        <li>Team mentorship and technical leadership</li>
+                        <li>Cross-functional collaboration (Product, Engineering, Ops)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Background Section -->
+    <section class="background-section">
+        <div class="container">
+            <h2 class="section-title">Background</h2>
+            <div class="section-divider"></div>
+            
+            <div class="education-list">
+                <p><strong>MS Statistics</strong> — Texas A&M University</p>
+                <p><strong>MA Economics</strong> — George Washington University</p>
+                <p><strong>BA Literature</strong> — UC Santa Cruz</p>
+            </div>
+            
+            <p class="unique-combination">
+                <em>Unique combination:</em> Econometric rigor for causal inference • Production ML at scale • Former educator (communication & mentorship skills)
+            </p>
+        </div>
+    </section>
+
+    <!-- CTA Footer -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Let's Connect</h2>
+            <p>Looking for a senior data scientist who combines statistical rigor with production ML expertise? Let's discuss how I can contribute to your team.</p>
+            <div class="cta-buttons">
+                <a href="resume.html" class="btn btn-light">View Full Resume</a>
+                <a href="https://linkedin.com/in/data-arts-data-science" target="_blank" class="btn btn-outline-light">LinkedIn Profile</a>
+                <a href="mailto:mchl.dvd.jhnsn@gmail.com" class="btn btn-outline-light">Email Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Michael Johnson. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
