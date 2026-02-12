@@ -1,0 +1,945 @@
+Can you help me build out my website johnsondatascience.com? It is currently using a Squarespace template.
+
+12:07 AM
+
+Strategized portfolio website optimization for job search success
+I'd be happy to help you build out your website! A strong portfolio site will be valuable for both full-time opportunities and potential consulting/contract work.
+
+Let me start by understanding what you currently have. Could you:
+
+Share what's currently on johnsondatascience.com (or let me know if I should search for it)
+Tell me your primary goal for the site:
+Primarily for job applications?
+Also positioning for consulting/freelance work?
+Showcase technical projects?
+All of the above?
+While I wait for that, here's my recommended structure based on your background:
+
+Suggested Website Structure
+Homepage
+Strong headline positioning you as "Senior Data Scientist | Marketing Measurement, Causal Inference & Production ML at Scale"
+Brief value proposition (2-3 sentences)
+Call-to-action buttons: "View Portfolio" | "Download Resume" | "Contact"
+Featured projects (3-4 cards with images)
+About Page
+Professional bio emphasizing your unique combination:
+Streaming media experience (100M+ users)
+Statistical rigor (MS Stats, MA Econ)
+Production ML expertise
+Teaching/mentorship background
+Photo (professional headshot)
+Why Orange County / location flexibility
+Portfolio/Projects
+Showcase 4-6 key projects with:
+
+Pluto TV Revenue Forecasting - Time series at scale
+Pluto TV Churn Prediction - ML at 100M+ users
+Pluto TV A/B Testing Framework - Bayesian methods
+Fancy Data Lakehouse - Infrastructure/architecture
+LLM Entity Resolution - GenAI application (98% accuracy)
+RAG Document Ranking - GenAI productivity tool
+Each project should have:
+
+Problem statement
+Approach/methodology
+Technical stack
+Quantified results
+Visuals (architecture diagrams, charts)
+Skills/Expertise
+Organized by theme:
+
+Marketing Measurement & Attribution
+Production ML at Scale
+Data Infrastructure
+Bayesian Methods & Causal Inference
+GenAI Applications
+Resume/CV
+Downloadable PDF
+Option to view in-browser
+Contact
+Email, LinkedIn, phone
+Optional: Contact form
+Availability status
+Would you like me to start by drafting content for any specific page? Or should I first look at what you currently have and make specific recommendations for improvement?
+
+Can you search the website?
+
+12:08 AM
+
+Thinking about my technical capabilities and limitations regarding web access
+I'll search for your website now.
+
+
+Sifted search results and pinpointed relevant website pages
+Let me fetch the actual website to see what you currently have:
+
+
+Examined website structure and identified improvement opportunities
+Perfect! I can see your current site. Here's what you have:
+
+Current State Assessment
+What's There:
+
+Basic Squarespace template with generic placeholder content
+Services page with "$99, $149, $199" packages (placeholder text)
+Shop page with generic "$25 products"
+Navigation: Home, Services, About, Contact, Shop, Cart, Book now
+Key Issues:
+
+All content is generic template filler - no actual information about you
+"Shop" and "Cart" don't make sense for a data scientist portfolio
+No portfolio/projects showcased
+No resume or technical work visible
+Doesn't position you for either job applications OR consulting
+Recommended Rebuild Strategy
+Given your urgent timeline and dual goals (full-time roles + potential consulting income), here's my recommendation:
+
+Phase 1: Immediate Job Search Focus (Do This Week)
+Simplify the navigation to:
+
+Home
+Portfolio
+Resume
+Contact
+Remove:
+
+Shop/Cart (not relevant)
+Generic "Services" page (confusing for recruiters)
+Priority Content:
+
+Homepage - Strong headline and 3-4 featured projects with:
+"Senior Data Scientist | Marketing Measurement, Production ML at Scale"
+Subtitle: "10 years building reliable ML systems for 100M+ user platforms"
+Download Resume button
+Featured project cards (Pluto TV revenue forecasting, Fancy infrastructure, RAG tool)
+Portfolio Page - Showcase your key projects:
+Pluto TV Revenue Forecasting - "Reduced MAPE 5% for financial planning across 100M+ users"
+Pluto TV A/B Testing Framework - "Bayesian experimentation that shortened SDLC 20%"
+Fancy Data Lakehouse - "Eliminated production downtime risk, 100% availability"
+LLM Entity Resolution - "98% accuracy duplicate detection with vector embeddings"
+RAG Document Ranking - "30 hours/month manual review time saved"
+Resume Page - Your resume with:
+Inline display version
+Download buttons for both DOCX and PDF
+"Last updated: February 2026"
+Contact - Simple form + email/phone/LinkedIn
+Phase 2: Add Consulting Option (After Securing Income)
+Once you have immediate income secured (contract role or bridge work), you can add back:
+
+Services page (but with REAL services based on your actual offerings)
+Testimonials (once you have them)
+Implementation Path
+Given the urgency, I recommend:
+
+Option A: Quick Squarespace Edit (This Week)
+
+Use existing Squarespace
+Replace all placeholder content with real info
+Remove Shop/Cart
+Add simple project cards to homepage
+Upload your resume
+Option B: Custom Build (1-2 Weeks)
+
+Move off Squarespace to custom site (more flexibility)
+I can help you build this with HTML/CSS/JavaScript
+Better control over presentation
+My Recommendation
+Do Option A immediately (this week) to have SOMETHING professional that recruiters can see. Then, if time permits and you're still searching in 2-3 weeks, we can do Option B for a more polished result.
+
+Would you like me to:
+
+Draft the actual copy for each page (homepage, portfolio, about)?
+Help you map out the Squarespace edits step-by-step?
+Or build you a custom HTML site from scratch?
+What's your preference given your timeline pressure?
+
+1
+
+12:10 AM
+
+Architected professional website copy positioning candidate strategically
+Perfect! I'll draft comprehensive copy for each page. This will position you professionally for recruiters while also leaving the door open for consulting opportunities down the road.
+
+HOMEPAGE COPY
+Hero Section
+Headline:
+
+Senior Data Scientist | Marketing Measurement & Production ML at Scale
+Subheadline: 10 years building reliable ML systems that drive revenue and mitigate risk for platforms serving 100M+ users. Expertise in Bayesian inference, causal attribution, and data infrastructure at scale.
+
+CTA Buttons: [View Portfolio] [Download Resume] [Contact Me]
+
+Location/Status: 📍 Orange County, CA | Open to Remote, Hybrid, or Local Roles
+
+Featured Work Section
+Section Title:
+
+Selected Projects
+Project Card 1:
+
+Revenue Forecasting at 100M+ Users
+Pluto TV (Paramount) Owned revenue and engagement forecasts across 30+ device types using Prophet and PySpark. Reduced MAPE by 5%, serving as the primary input for executive financial planning.
+
+Tech Stack: Python, PySpark, Prophet, MLFlow, Databricks, Snowflake
+[Learn More →]
+
+Project Card 2:
+
+Bayesian A/B Testing Framework
+Pluto TV (Paramount) Established statistical framework using PyMC for causal impact measurement with full uncertainty quantification. Shortened product development cycles by 20% and prevented negative-impact features from reaching production.
+
+Tech Stack: PyMC, Bayesian Inference, Python, CI/CD
+[Learn More →]
+
+Project Card 3:
+
+Data Lakehouse Architecture
+Fancy (Fintech) Architected and deployed scalable data infrastructure using AWS DMS, S3, Glue, and Athena. Eliminated reporting-induced production downtime risks and ensured 100% system availability for finance and product teams.
+
+Tech Stack: AWS (DMS, S3, Glue, Athena), Terraform, Infrastructure as Code
+[Learn More →]
+
+Project Card 4:
+
+LLM-Based Entity Resolution
+Independent Project Built duplicate detection system using vector embeddings (Sentence-Transformers, PyTorch), achieving 98% accuracy in entity matching. Developed RAG application to rank 100K+ documents, reducing manual review time by 30 hours/month.
+
+Tech Stack: PyTorch, Sentence-Transformers, RAG, Vector Embeddings
+[Learn More →]
+
+Core Expertise Section
+Section Title:
+
+What I Bring to Your Team
+Column 1:
+
+Marketing Measurement & Attribution
+Media Mix Modeling (MMM) validation and calibration
+Multi-touch attribution (MTA)
+Incrementality testing and lift measurement
+Bayesian causal inference with uncertainty quantification
+Marketing ROI optimization at $10M+ monthly budgets
+Column 2:
+
+Production ML at Scale
+Churn prediction for 100M+ users (Ray on Databricks)
+Time series forecasting (Prophet, ARIMA, SARIMA)
+Real-time inference pipelines
+Model lifecycle management (MLFlow)
+Feature engineering for massive datasets (50TB+ monthly)
+Column 3:
+
+Data Infrastructure & Leadership
+Data Lakehouse architecture (AWS, Terraform)
+Infrastructure as Code (IaC) for automated deployments
+Platform governance and compliance
+Team mentorship and technical leadership
+Cross-functional collaboration (Product, Engineering, Operations)
+Education & Background Section
+Section Title:
+
+Background
+MS Statistics — Texas A&M University
+MA Economics — George Washington University
+BA Literature — UC Santa Cruz
+
+Unique Combination: Econometric rigor for causal inference • Production ML at scale • Former English teacher (communication & mentorship skills)
+
+Call-to-Action Footer
+Text:
+
+Let's Connect
+Looking for a senior data scientist who combines statistical rigor with production ML expertise? Let's discuss how I can contribute to your team.
+
+Buttons: [View Full Resume] [LinkedIn Profile] [Email Me]
+
+PORTFOLIO PAGE COPY
+Page Header
+Portfolio
+Selected projects demonstrating production ML at scale, marketing measurement, infrastructure development, and GenAI applications.
+
+Project 1: Revenue Forecasting at Scale
+Pluto TV (Paramount) | Oct 2021 – July 2025
+
+The Challenge
+Pluto TV's leadership needed accurate revenue and engagement forecasts across 30+ device types for executive financial planning. Forecasts had to account for device-specific trends, seasonality, and external factors while maintaining low error rates at massive scale (100M+ users).
+
+My Approach
+Methodology: Built time series models using Prophet and PySpark, incorporating seasonality, device-specific trends, and external factors
+Scale: Processed forecasts for 30+ unique device types across 100M+ users
+Tools: MLFlow for experiment tracking and model versioning
+Collaboration: Continuously iterated based on forecast accuracy reviews with Finance and Executive teams
+Results
+5% reduction in MAPE — significantly improved forecast accuracy
+Primary input for executive financial planning — forecasts became the authoritative source for business decisions
+Production deployment — models ran on auto-scaling Databricks clusters
+Technical Stack: Python, PySpark, Prophet, MLFlow, Databricks, Snowflake
+
+Project 2: Bayesian A/B Testing Framework
+Pluto TV (Paramount) | Oct 2021 – July 2025
+
+The Challenge
+Product releases lacked a rigorous statistical framework for evaluating feature impact, leading to longer development cycles and occasional negative-impact features reaching production. The team needed a way to measure causal impact with confidence intervals, not just point estimates.
+
+My Approach
+Methodology: Implemented Bayesian inference framework using PyMC for statistical significance and causal impact testing
+Integration: Built framework into CI/CD pipeline for systematic experiment evaluation
+Uncertainty Quantification: Provided credible intervals (not just p-values) so stakeholders understood confidence levels
+Education: Mentored team on Bayesian methods and proper interpretation of results
+Results
+20% shorter software development lifecycle — faster, more confident decision-making
+Prevented negative-impact features from production — systematic testing caught issues earlier
+Team adoption — became the standard framework for all product experiments
+Technical Stack: PyMC, Python, Bayesian Inference, CI/CD
+
+Project 3: Churn Prediction at 100M+ Users
+Pluto TV (Paramount) | Oct 2021 – July 2025
+
+The Challenge
+Pluto TV needed to predict churn for 100M+ users to optimize retention marketing spend. Traditional approaches couldn't handle the scale, and the team needed survival probabilities (not just binary churn predictions) for precise targeting.
+
+My Approach
+Architecture: Used Ray on Databricks for distributed hyperparameter tuning and model cross-validation
+Scale: Designed pipeline to process users in parallel on auto-scaling clusters
+Feature Engineering: Behavioral signals (session depth, recency, content preferences)
+Calibration: Ensured probability outputs were well-calibrated for accurate targeting
+Results
+15% increase in retention strategy ROI — enabled more precise targeting of at-risk users
+Scalable production system — handled 100M+ users with auto-scaling infrastructure
+Actionable outputs — delivered survival probabilities marketing could act on
+Technical Stack: Python, Ray, Databricks, XGBoost, Feature Engineering
+
+Project 4: Data Lakehouse Architecture
+Fancy (Fintech) | Aug 2025 – Jan 2026
+
+The Challenge
+Fancy's analytics queries were running directly against the production database, creating downtime risks during peak reporting periods. The organization needed a scalable data infrastructure that decoupled analytics from production while providing a single source of truth.
+
+My Approach
+Architecture: Designed and deployed Data Lakehouse using AWS DMS for replication, S3 for storage, Glue for cataloging, and Athena for querying
+Infrastructure as Code: Used Terraform for all provisioning to ensure repeatability and environment consistency
+Scale: Replicated 8 core schemas and 124 tables, creating single source of truth for 2,500+ merchants
+Governance: Established data quality checks and access controls
+Results
+Eliminated production downtime risk — 100% of analytical queries moved off operational RDS
+100% system availability — Finance, Product, and Marketing teams gained reliable 24/7 access
+90% reduction in environment setup time — Terraform automation enabled consistent deployments
+Technical Stack: AWS (DMS, S3, Glue, Athena), Terraform, Infrastructure as Code
+
+Project 5: Marketing Spend Optimization
+Pluto TV (Paramount) | Oct 2021 – July 2025
+
+The Challenge
+Marketing team needed daily visibility into progress toward monthly targets across 30+ device types to enable agile budget reallocation. Existing reporting was too slow and lacked predictive components.
+
+My Approach
+Real-time dashboards: Built Tableau dashboards reading from dynamic views in Snowflake and BigQuery
+Pacing models: Deployed predictive models measuring daily pacing toward monthly metric targets
+Actionable insights: Surfaced to executives for rapid budget reallocation decisions
+Results
+3% lift in marketing ROI — through agile budget reallocation based on pacing signals
+Executive adoption — dashboards became daily tool for leadership decisions
+$10M+ monthly budgets optimized — across digital and traditional channels
+Technical Stack: Python, Tableau, Snowflake, BigQuery
+
+Project 6: LLM Entity Resolution & RAG Application
+Independent Project | 2024
+
+The Challenge
+Duplicate detection in large catalogs (e.g., licensed Starbucks store items) required manual review. Building a system that could identify near-duplicates with high accuracy while ranking retrieved documents for human review.
+
+My Approach
+Entity Resolution: Measured catalog item similarity using product description vector embeddings with Sentence-Transformers and PyTorch
+RAG Application: Built Retrieval-Augmented Generation tool to dynamically retrieve and re-rank 100K+ documents
+Evaluation: Achieved 98% accuracy in duplicate detection through careful threshold tuning
+Results
+98% accuracy in duplicate detection
+30 hours monthly saved in manual review time
+Scalable architecture — handles 100K+ documents with sub-second retrieval
+Technical Stack: PyTorch, Sentence-Transformers, Vector Embeddings, RAG Architecture
+
+Project 7: Merchant Performance Analytics
+Fancy (Fintech) | Aug 2025 – Jan 2026
+
+The Challenge
+Fancy had 2,500+ merchant partners but lacked visibility into which partnerships were most valuable and which were underperforming. Leadership needed data-driven insights to inform partnership renewal strategies.
+
+My Approach
+Segmentation Framework: Built analytical framework segmenting merchants by transaction volume, customer retention contribution, and revenue per user
+Dashboards: Created executive dashboards for partnerships team
+Actionable insights: Identified high-value segments and at-risk partnerships
+Results
+Informed partnership renewal decisions — data became primary input for negotiation strategy
+Standard framework established — segmentation logic used for evaluating new merchant opportunities
+Technical Stack: Python, SQL, Data Visualization
+
+Additional Experience
+Evolus Inc — Deployed DBSCAN clustering for user segmentation (12% trial conversion improvement), automated reporting pipelines via Apache Airflow (48 hours → 4 hours), managed analytics for $10M monthly marketing budgets
+
+Aviana Global Technologies — Deployed XGBoost churn models achieving 18% reduction, engineered pipelines for 10M+ records on NVIDIA GPUs
+
+MINDBODY Software — Built Deep Learning retention models (Keras) with 90% accuracy, validated $2M in strategic investments
+
+Hanover Research Council — Delivered consumer behavior insights shaping $5M+ in client marketing campaigns
+
+ABOUT PAGE COPY
+About
+Who I Am
+I'm a Senior Data Scientist with 10 years of experience building production ML systems for platforms serving 100M+ users. My background combines econometric rigor (MS Statistics, MA Economics) with hands-on production ML expertise—from revenue forecasting that drives financial planning to data infrastructure that ensures 24/7 system reliability.
+
+What makes my approach unique is the intersection of three things:
+
+Statistical Rigor — My training in Statistics and Economics gives me the causal inference mindset that marketing measurement and experimentation demand. I instinctively ask "what variation in the data identifies this effect?" and "could this be confounded?"
+
+Production ML at Scale — I've built systems that process 50TB+ monthly, serve predictions for 100M+ users, and handle hundreds of millions of events daily. I understand both the statistical theory and the operational reality of deploying models that businesses rely on.
+
+Communication & Mentorship — Before transitioning to data science, I taught English in Japan for four years. That experience fundamentally shaped how I communicate technical concepts to non-technical stakeholders and mentor junior data scientists—I know how to break down complex ideas and adapt my teaching style to different learning preferences.
+
+My Philosophy
+"Decision Owner" Mindset
+I don't just build models—I own the decisions those models enable. Whether it's revenue forecasts serving as the primary input for executive financial planning or churn predictions driving retention strategy, I ensure the systems I build are reliable enough for leadership to stake real business outcomes on them.
+
+Triangulation Over Single Methods
+In marketing measurement, no single methodology provides ground truth. I believe in triangulation: using incrementality experiments to calibrate MMM priors, while MTA provides tactical speed for daily optimization. This philosophy extends to all my work—multiple validation approaches, uncertainty quantification, and healthy skepticism of any single metric.
+
+GenAI as Productivity Multiplier
+I use GenAI coding tools (Cursor, Copilot, LLM APIs) daily as productivity multipliers. They've become integral to how I work: rapid prototyping, code review, documentation generation, and exploring unfamiliar codebases. I also mentor team members on effective AI-assisted development practices.
+
+Career Journey
+Pluto TV (Paramount) — 2021-2025
+Lead data scientist for Paramount's free ad-supported streaming platform. Owned revenue forecasting, built Bayesian experimentation framework, architected churn prediction at scale, and administered shared data science infrastructure for a 10-person team.
+
+Fancy (Fintech) — 2025-2026
+Recruited to modernize data infrastructure and drive insights for high-growth fintech platform serving 2,500+ merchant partners. Architected Data Lakehouse using AWS and Terraform, owned merchant performance analytics.
+
+Earlier Career — 2013-2021
+Data Scientist roles at Evolus Inc, Aviana Global Technologies, and MINDBODY Software. Content Analyst at Hanover Research Council delivering insights for $5M+ marketing campaigns.
+
+Teaching Background — 2007-2011
+English Teacher at AEON Corporation in Nara, Japan. Developed curriculum to upskill motivated professionals—a foundation that now informs my approach to mentoring junior data scientists and communicating with non-technical stakeholders.
+
+Education
+MS Statistics — Texas A&M University
+MA Economics — George Washington University
+BA Literature — UC Santa Cruz
+
+Technical Expertise
+Programming & Tools: Python, SQL, R, Spark/PySpark, C++, Bash
+
+ML & Statistical Methods: Bayesian Inference (PyMC), Causal Inference, Time Series (Prophet, ARIMA), Gradient Boosting (XGBoost, CatBoost), Deep Learning (PyTorch/Keras), NLP/Embeddings, Clustering
+
+Data Infrastructure: AWS (S3, Glue, Athena, DMS, Redshift), Databricks, Snowflake, BigQuery, Terraform, Airflow, MLFlow, Ray
+
+Marketing Measurement: Media Mix Modeling (MMM), Multi-Touch Attribution (MTA), Incrementality Testing, Adstock & Saturation Modeling
+
+Visualization & BI: Tableau, Power BI, Streamlit, Plotly
+
+What I'm Looking For
+I'm currently seeking senior-level data science or ML engineering roles where I can apply my experience in:
+
+Marketing measurement and attribution — MMM, MTA, incrementality testing, causal inference
+Production ML at scale — Building systems that serve millions of users reliably
+Experimentation and A/B testing — Bayesian methods, causal impact measurement
+Data infrastructure — Lakehouse architecture, data platform development
+Team leadership — Mentoring junior scientists, establishing technical standards
+Location: Orange County, CA — open to remote, hybrid, or local positions
+
+Contact: mchl.dvd.jhnsn@gmail.com | (949) 340-4330 | LinkedIn
+
+CONTACT PAGE COPY
+Let's Connect
+Whether you're hiring for a data science role, exploring consulting opportunities, or just want to chat about marketing measurement and production ML, I'd love to hear from you.
+
+Email
+mchl.dvd.jhnsn@gmail.com
+
+Phone
+(949) 340-4330
+
+LinkedIn
+linkedin.com/in/data-arts-data-science
+
+Location
+Orange County, California
+Open to remote, hybrid, or local positions
+
+Current Status
+Actively seeking: Senior Data Scientist, Staff Data Scientist, ML Engineer, or Director-level roles in:
+
+Marketing measurement and attribution
+Production ML and personalization
+Experimentation and causal inference
+Data infrastructure and platform development
+Open to: Full-time, contract, or consulting arrangements
+
+Resume: [Download PDF] [Download DOCX]
+
+Next Steps for You
+Copy this content into a Google Doc or Word file for easy editing
+Customize any sections that need adjustment (add/remove projects, tweak language)
+Replace placeholder links with your actual LinkedIn URL, resume files, etc.
+Let me know when you're ready and I'll help you map this onto your Squarespace site structure
+Would you also like me to draft some suggested meta descriptions for SEO, or help you think through the visual design/layout for how these pages should look?
+
+Help me think through the visual design and layout
+
+12:13 AM
+
+Architected practical design strategy balancing professionalism with implementation speed
+Great! Let me break down the visual design thinking for a professional data science portfolio that's both recruiter-friendly and implementable quickly in Squarespace.
+
+Overall Design Philosophy
+Goal: Clean, professional, technical but approachable. Think "senior engineer's portfolio" not "design agency showpiece."
+
+Aesthetic: Modern minimal with data visualization accents. Let your work be the star.
+
+Key Principle: Hierarchy and scannability. Recruiters spend 30 seconds on your site—make those seconds count.
+
+Color Scheme
+Option A: Blue Spectrum (Professional, Tech-Forward)
+Primary: Deep navy blue (
+#1a365d) for headers/navigation
+Secondary: Bright blue (
+#3182ce) for CTAs and links
+Accent: Teal (
+#0694a2) for highlights
+Neutral: Light gray (
+#f7fafc) backgrounds, dark gray (
+#2d3748) body text
+Success: Green (
+#48bb78) for metrics/results
+Why this works: Blue conveys trust and professionalism. The data viz community heavily uses blue gradients. Safe choice.
+
+Option B: Neutral + Accent (Sophisticated, Versatile)
+Primary: Charcoal (
+#2d3748) for headers
+Secondary: Warm gray (
+#718096) for subheads
+Accent: Vibrant orange (
+#ed8936) for CTAs and highlights
+Neutral: Off-white (
+#fafafa) backgrounds
+Data Viz: Use multi-color palette only in charts (blues, greens, oranges)
+Why this works: Lets your project visuals pop. Orange accent creates energy without being overwhelming.
+
+My Recommendation: Option A for safety and speed, Option B if you want to stand out.
+Typography
+Headings:
+
+Sans-serif, bold — Inter, Work Sans, or IBM Plex Sans
+Large page titles: 48px
+Section headers: 32px
+Card titles: 24px
+Body Text:
+
+Sans-serif, regular — Same font family as headers for consistency
+Body: 18px (larger for readability)
+Captions: 14px
+Monospace (for technical details):
+
+Monospace — IBM Plex Mono or Source Code Pro
+Use for: Tech stack lists, code snippets, file paths
+Size: 16px
+Line Height: 1.6 for body text (improves readability)
+
+Page-by-Page Layout
+HOMEPAGE Layout
+Section 1: Hero (Above the Fold)
+
+┌─────────────────────────────────────────┐
+│  NAVIGATION BAR                         │
+├─────────────────────────────────────────┤
+│                                         │
+│   [Your Photo]    MICHAEL JOHNSON      │
+│   (circular,      Senior Data Scientist│
+│    150px)         Marketing Measurement │
+│                   & Production ML       │
+│                                         │
+│   10 years building reliable ML systems │
+│   for 100M+ users. Expertise in        │
+│   Bayesian inference, causal inference, │
+│   and data infrastructure at scale.     │
+│                                         │
+│   [Download Resume] [View Portfolio]    │
+│                                         │
+│   📍 Orange County, CA | Remote/Hybrid  │
+└─────────────────────────────────────────┘
+Design Notes:
+
+Hero section takes full viewport height
+Centered text, clean whitespace
+Photo optional but recommended (humanizes)
+CTAs are prominent buttons with hover states
+Section 2: Featured Projects (Below Fold)
+
+┌─────────────────────────────────────────┐
+│         SELECTED PROJECTS               │
+│         —————————————                   │
+│                                         │
+│  ┌─────────┐  ┌─────────┐  ┌─────────┐│
+│  │ [IMG]   │  │ [IMG]   │  │ [IMG]   ││
+│  │ Project1│  │ Project2│  │ Project3││
+│  │ Title   │  │ Title   │  │ Title   ││
+│  │         │  │         │  │         ││
+│  │ Short   │  │ Short   │  │ Short   ││
+│  │ desc    │  │ desc    │  │ desc    ││
+│  │ +metric │  │ +metric │  │ +metric ││
+│  │         │  │         │  │         ││
+│  │ Tech:   │  │ Tech:   │  │ Tech:   ││
+│  │ PyMC...│  │ AWS...  │  │ PyTorch ││
+│  │         │  │         │  │         ││
+│  │[Learn→]│  │[Learn→]│  │[Learn→]││
+│  └─────────┘  └─────────┘  └─────────┘│
+│                                         │
+│  ┌─────────┐                            │
+│  │ [IMG]   │                            │
+│  │ Project4│  [Add one more if you     │
+│  │ ...     │   want 4 featured]        │
+│  └─────────┘                            │
+└─────────────────────────────────────────┘
+Design Notes:
+
+3-column grid on desktop (1 column on mobile)
+Each card:
+Visual at top (screenshot, diagram, or icon)
+Project title (bold, 24px)
+2-3 sentence description
+Quantified metric highlighted (e.g., "↑5% MAPE reduction" in green)
+Tech stack in monospace font, smaller
+"Learn More →" link
+Cards have subtle shadow, hover effect (slight lift + shadow deepens)
+Consistent height across cards
+Section 3: Core Expertise
+
+┌─────────────────────────────────────────┐
+│      WHAT I BRING TO YOUR TEAM          │
+│      ——————————————————————             │
+│                                         │
+│  ┌─────────┐  ┌─────────┐  ┌─────────┐│
+│  │  [Icon] │  │  [Icon] │  │  [Icon] ││
+│  │Marketing│  │Production│  │  Data   ││
+│  │Measure- │  │  ML at  │  │Infrastr-││
+│  │  ment   │  │  Scale  │  │ ucture  ││
+│  │         │  │         │  │         ││
+│  │• MMM    │  │• 100M+  │  │• Lake-  ││
+│  │• MTA    │  │  users  │  │  house  ││
+│  │• Increm-│  │• Real-  │  │• Terr-  ││
+│  │  entali-│  │  time   │  │  aform  ││
+│  │  ty     │  │  infer- │  │• Team   ││
+│  │• Bayes- │  │  ence   │  │  lead-  ││
+│  │  ian CI │  │• MLFlow │  │  ership ││
+│  └─────────┘  └─────────┘  └─────────┘│
+└─────────────────────────────────────────┘
+Design Notes:
+
+3-column grid
+Simple line icons at top of each column
+Bullet points in clean list
+Light background color to differentiate section
+Section 4: Education & Background (Compact)
+
+┌─────────────────────────────────────────┐
+│           BACKGROUND                    │
+│           ——————————                    │
+│                                         │
+│  MS Statistics — Texas A&M University   │
+│  MA Economics — George Washington Univ. │
+│  BA Literature — UC Santa Cruz          │
+│                                         │
+│  Unique combination: Econometric rigor  │
+│  for causal inference • Production ML   │
+│  at scale • Former educator             │
+└─────────────────────────────────────────┘
+Design Notes:
+
+Centered text
+Minimal, clean presentation
+Use bullets (•) for visual breaks
+Section 5: CTA Footer
+
+┌─────────────────────────────────────────┐
+│         LET'S CONNECT                   │
+│         —————————————                   │
+│                                         │
+│  Looking for a senior data scientist who│
+│  combines statistical rigor with        │
+│  production ML expertise?               │
+│                                         │
+│  [View Full Resume] [LinkedIn] [Email]  │
+└─────────────────────────────────────────┘
+Design Notes:
+
+Dark background (navy or charcoal)
+White text
+Large, prominent CTA buttons
+Sticky or repeating across pages
+PORTFOLIO PAGE Layout
+Header:
+
+┌─────────────────────────────────────────┐
+│              PORTFOLIO                  │
+│              —————————                  │
+│                                         │
+│  Selected projects demonstrating        │
+│  production ML at scale, marketing      │
+│  measurement, and infrastructure.       │
+└─────────────────────────────────────────┘
+Project Detail Card (Repeated for each project):
+
+┌─────────────────────────────────────────┐
+│                                         │
+│  ┌───────────────────────────────────┐ │
+│  │                                   │ │
+│  │    [PROJECT IMAGE / DIAGRAM]      │ │
+│  │        (WIDE FORMAT)              │ │
+│  │                                   │ │
+│  └───────────────────────────────────┘ │
+│                                         │
+│  REVENUE FORECASTING AT 100M+ USERS     │
+│  Pluto TV (Paramount) | 2021-2025       │
+│                                         │
+│  THE CHALLENGE                          │
+│  Pluto TV's leadership needed accurate  │
+│  revenue forecasts across 30+ devices...│
+│                                         │
+│  MY APPROACH                            │
+│  • Built time series models with Prophet│
+│  • Processed 30+ device types at scale  │
+│  • Used MLFlow for tracking...          │
+│                                         │
+│  RESULTS                                │
+│  ✓ 5% reduction in MAPE                 │
+│  ✓ Primary input for exec planning      │
+│  ✓ Production deployment at scale       │
+│                                         │
+│  TECH STACK                             │
+│  Python • PySpark • Prophet • MLFlow •  │
+│  Databricks • Snowflake                 │
+│                                         │
+│  ───────────────────────────────────── │
+└─────────────────────────────────────────┘
+Design Notes for Each Project:
+
+Hero visual at top: Architecture diagram, chart, or screenshot (16:9 ratio)
+Structured sections: Challenge → Approach → Results → Tech Stack
+Results use checkmarks (✓) and green color for positive metrics
+Tech stack uses bullet separators (•) in monospace font
+Light gray divider between projects
+Consistent spacing/padding
+Project Visuals You'll Need:
+
+Revenue Forecasting: Time series chart showing actual vs. forecast
+A/B Testing: Simple diagram of experimentation workflow
+Churn Prediction: Survival curve or feature importance chart
+Data Lakehouse: Architecture diagram (AWS services connected)
+Marketing Optimization: Dashboard screenshot or ROI chart
+LLM Entity Resolution: Embedding space visualization or accuracy comparison
+Merchant Analytics: Segmentation matrix or top merchants chart
+ABOUT PAGE Layout
+┌─────────────────────────────────────────┐
+│                ABOUT                    │
+│                —————                    │
+│                                         │
+│  ┌─────────┐  WHO I AM                 │
+│  │         │                            │
+│  │ [PHOTO] │  I'm a Senior Data...      │
+│  │  250px  │  [Bio text continues       │
+│  │         │   for 3-4 paragraphs]      │
+│  └─────────┘                            │
+│                                         │
+│  ───────────────────────────────────── │
+│                                         │
+│  MY PHILOSOPHY                          │
+│                                         │
+│  "Decision Owner" Mindset               │
+│  I don't just build models...           │
+│                                         │
+│  Triangulation Over Single Methods      │
+│  In marketing measurement...            │
+│                                         │
+│  ───────────────────────────────────── │
+│                                         │
+│  CAREER JOURNEY                         │
+│                                         │
+│  → Pluto TV (Paramount) — 2021-2025     │
+│    Lead data scientist description...   │
+│                                         │
+│  → Fancy (Fintech) — 2025-2026          │
+│    Recruited to modernize...            │
+│                                         │
+│  → Earlier Career — 2013-2021           │
+│    Data Scientist roles...              │
+│                                         │
+│  ───────────────────────────────────── │
+│                                         │
+│  EDUCATION                              │
+│  MS Statistics — Texas A&M              │
+│  MA Economics — George Washington       │
+│  BA Literature — UC Santa Cruz          │
+│                                         │
+│  ───────────────────────────────────── │
+│                                         │
+│  TECHNICAL EXPERTISE                    │
+│  [Organized in clean columns]           │
+└─────────────────────────────────────────┘
+Design Notes:
+
+Professional headshot floats left with bio text wrapping (desktop)
+Use horizontal rules (light gray) to separate major sections
+Career journey uses arrow (→) for visual flow
+Technical expertise in 2-3 columns
+More text-heavy but broken up with whitespace
+CONTACT PAGE Layout
+┌─────────────────────────────────────────┐
+│            LET'S CONNECT                │
+│            ————————————                 │
+│                                         │
+│  Whether you're hiring for a data       │
+│  science role or exploring consulting...│
+│                                         │
+│  ┌─────────────────────────────────┐   │
+│  │                                 │   │
+│  │    CONTACT INFORMATION          │   │
+│  │                                 │   │
+│  │    📧 Email                     │   │
+│  │    mchl.dvd.jhnsn@gmail.com     │   │
+│  │                                 │   │
+│  │    📞 Phone                     │   │
+│  │    (949) 340-4330               │   │
+│  │                                 │   │
+│  │    💼 LinkedIn                  │   │
+│  │    [Link]                       │   │
+│  │                                 │   │
+│  │    📍 Location                  │   │
+│  │    Orange County, CA            │   │
+│  │                                 │   │
+│  └─────────────────────────────────┘   │
+│                                         │
+│  CURRENT STATUS                         │
+│  Actively seeking: Senior Data Scientist│
+│  Staff Data Scientist, ML Engineer...   │
+│                                         │
+│  [Download PDF Resume]                  │
+│  [Download DOCX Resume]                 │
+└─────────────────────────────────────────┘
+Design Notes:
+
+Centered, clean layout
+Contact info in card with subtle border
+Emoji icons for visual interest (or use line icons)
+Resume download buttons prominent
+Optional: Add Squarespace contact form below
+Navigation Design
+Desktop:
+
+┌─────────────────────────────────────────┐
+│  MICHAEL JOHNSON    Home Portfolio About│
+│  Data Scientist           Resume Contact│
+└─────────────────────────────────────────┘
+Design Notes:
+
+Sticky header (stays visible when scrolling)
+Left: Your name/logo (links to home)
+Right: Navigation links
+Hover: Underline animation or color change
+Active page: Underline or highlighted
+Mobile:
+
+┌─────────────────────┐
+│  MICHAEL JOHNSON  ☰ │
+└─────────────────────┘
+Hamburger menu (☰) expands to show full nav
+Visual Assets You'll Need to Create
+Priority 1 (Must Have This Week):
+Professional headshot (square, high resolution)
+Resume PDFs (already have these)
+Placeholder project images (can use simple diagrams or stock data viz images temporarily)
+Priority 2 (Create Over Next 2 Weeks):
+Architecture diagram for Fancy Data Lakehouse
+Tools: Draw.io, Lucidchart, or even PowerPoint
+Show: AWS services (DMS, S3, Glue, Athena) with arrows
+Time series forecast chart (Pluto TV)
+Can create with Matplotlib/Plotly
+Show: Historical data + forecast line + confidence intervals
+Feature importance or ROI chart (Marketing/Churn)
+Bar chart showing top features or ROI improvements
+Bayesian A/B test workflow diagram
+Simple flowchart: Control/Treatment → PyMC → Posterior → Decision
+Tools for Creating Visuals:
+Architecture diagrams: Draw.io (free), Lucidchart, Excalidraw
+Charts/graphs: Python (Matplotlib, Plotly), Tableau, Google Sheets
+Simple mockups: Canva (has tech/data templates)
+Screenshots: Actual work if allowed, or create sanitized versions
+Squarespace-Specific Implementation Tips
+Template Recommendation:
+"Bedford" or "Wells" templates work well for portfolios
+"Rally" if you want more visual emphasis
+Avoid: Templates with too much white space or artistic flair
+Squarespace Sections to Use:
+Hero Section (Banner): For homepage hero
+Gallery Section (Grid): For project cards
+Text Section: For about/bio content
+Quote Block: For philosophy sections
+Button Block: For CTAs
+Image Block: For project visuals
+Customization Options:
+Colors: Site Styles → Colors → Set your palette
+Fonts: Site Styles → Fonts → Choose headings + body
+Spacing: Use spacer blocks between sections
+Shadows: CSS can add card shadows (I can provide code)
+Mobile Responsiveness Checklist
+Squarespace handles most of this, but verify:
+
+ Navigation collapses to hamburger menu
+ Project cards stack vertically (1 column)
+ Font sizes scale down appropriately
+ Buttons are large enough to tap (44px minimum)
+ Images don't overflow
+ No horizontal scrolling
+Quick Visual Hierarchy Rules
+Size: Most important → Largest
+Page titles: 48px
+Section headers: 32px
+Body text: 18px
+Weight: Emphasis → Bold
+Headers: Bold
+Metrics/results: Bold
+Body: Regular
+Color: Attention → Bright accent
+CTAs: Bright blue/orange button
+Metrics: Green for positive
+Links: Accent color with underline on hover
+Spacing: Separation → Whitespace
+Generous padding around sections
+Clear separation between projects
+Don't crowd the page
+Before/After Preview
+BEFORE (Current State):
+
+Generic template with placeholder "$99 service" cards
+No actual information about you
+Confusing "Shop" and "Cart" buttons
+Looks like everyone else's template
+AFTER (With This Design):
+
+Clean, professional DS portfolio
+Immediate understanding of your expertise
+Scannable project showcase with metrics
+Clear CTAs for recruiters
+Stands out as legitimate senior-level professional
+Action Steps
+This Week:
+
+Choose color scheme (Option A or B above)
+Get/use professional headshot
+Create 1-2 simple architecture diagrams (Fancy Lakehouse, A/B framework)
+Find or create placeholder visuals for other projects
+Implement homepage + portfolio page with real content
+Next Week: 6. Refine visuals based on feedback 7. Add About page 8. Polish Contact page 9. Test on mobile 10. Share with trusted colleague for feedback
+
+Want me to help you with:
+
+Creating specific architecture diagrams (I can describe exactly what to draw)?
+Squarespace CSS code for custom styling (shadows, hover effects)?
+Icon recommendations from free resources (Font Awesome, Heroicons)?
+Or are you ready to start implementing and want specific step-by-step instructions for editing your Squarespace site?
